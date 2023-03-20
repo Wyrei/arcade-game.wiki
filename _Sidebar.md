@@ -1,1 +1,1 @@
-lklk;k
+[lklk;k](https://github.com/Wyrei/arcade-game.wiki.git)
